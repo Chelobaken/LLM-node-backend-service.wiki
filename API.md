@@ -1,12 +1,12 @@
 # Routes: 
 ## /ai
-1. /ai/message{\n
-   "model": string, <- имя модели\n
-   "message": string, <- текст сообщения\n
-   "stream": bool, <-отправка в реальном времени\n
-  }\n
+**/ai/message** {
+   "model": string, > имя модели
+   "message": string, > текст сообщения
+   "stream": bool, > отправка в реальном времени
+  }
 ## /status
-{\n
-  "busy": bool, <- Статус ноды\n
-  "users": int\n
-}\n
+{
+  "busy": bool, > Статус ноды
+  "users": int
+}
